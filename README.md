@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # 🌱 AI-Grow Backend  
 
 Backend API cho dự án **AI-Grow**, được xây dựng bằng **Spring Boot** và **MySQL**.  
@@ -113,3 +114,6 @@ docker compose up -d --build
 
 ## 👨‍💻 Nhóm phát triển
 _**NeoMind Team**_ – AIGrow Workspace Backend
+=======
+# BE
+>>>>>>> a9477b24215c827ae4c61e074076b73860b408af
